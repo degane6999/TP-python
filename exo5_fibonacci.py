@@ -1,0 +1,6 @@
+a= int (input("premier nombre :"))
+b= int (input("deuxieme nombre :"))
+c= int (input("troisieme nombre:"))
+tries = sorted([a,b,c])
+print("mediane des trois nombres :")
+print(tries[1])
